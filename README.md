@@ -10,7 +10,7 @@
 <br>
 
 	Dependencies: requests.
-	Python requires: 3.13 or greater.
+	Python requires: 3.14 or greater.
     Tested against Odoo 19.0 CE.
 <br>
 

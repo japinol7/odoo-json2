@@ -5,9 +5,9 @@ version = "0.0.1"
 classifiers = [
     "License :: MIT License",
 ]
-requires-python=">=3.13"
+requires-python=">=3.14"
 dependencies = [
-    "requests>=2.32.5,<3",
+    "requests>=2.34.2,<3",
 ]
 
 [project.optional-dependencies]
