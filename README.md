@@ -2,7 +2,7 @@
     Odoo json-2 client using 'requests' as the underlying transport.
 <br>
 
-	version: 0.0.2
+	version: 0.1.0
 	author: Joan A. Pinol
 	author_nickname: japinol
 	author_gitHub: japinol7
@@ -10,8 +10,8 @@
 <br>
 
 	Dependencies: requests.
-	Python requires: 3.14 or greater.
-    Tested against Odoo 19.0 CE.
+	Python requires: 3.15 or greater.
+    Tested against Odoo 18.0 CE and 19.0 CE.
 <br>
 
 
@@ -39,7 +39,7 @@
 ### Install the last package tag released from this repo in your project
 Add this to your requirements.txt file: <br>
 
-    git+https://github.com/japinol7/odoo-json2.git@v0.0.2
+    git+https://github.com/japinol7/odoo-json2.git@v0.1.0
 
 <br>
 Alternatively, if you use an uv toml file: <br>
@@ -49,7 +49,7 @@ Alternatively, if you use an uv toml file: <br>
     ]
     
     [tool.uv.sources]
-    odoo-json2 = { git = "https://github.com/japinol7/odoo-json2.git", rev = "v0.0.2" }
+    odoo-json2 = { git = "https://github.com/japinol7/odoo-json2.git", rev = "v0.1.0" }
 
 <br>
 .
